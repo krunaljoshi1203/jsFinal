@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product CRUD</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Product Management</h1>
+
+<div class="form-box">
+<input type="text" id="title" placeholder="Product Title">
+<input type="number" id="price" placeholder="Product Price">
+<input type="text" id="image" placeholder="Image URL">
+<input type="text" id="category" placeholder="Category">
+<button onclick="addProduct()" id="submitBtn">Add Product</button>
+</div>
+
+<div class="controls">
+<input type="text" id="search" placeholder="Search by title" onkeyup="searchProduct()">
+<select onchange="sortProducts(this.value)">
+<option value="">Sort By Price</option>
+<option value="low">Low to High</option>
+<option value="high">High to Low</option>
+</select>
+<select onchange="filterCategory(this.value)">
+<option value="">Filter By Category</option>
+<option value="Electronics">Electronics</option>
+<option value="Clothes">Clothes</option>
+<option value="Shoes">Shoes</option>
+</select>
+</div>
+
+<div id="productList" class="product-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
